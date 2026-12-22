@@ -6,7 +6,7 @@
 
 [make.fun bounty](https://make.fun/c/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b)
 
-> AI stocks will outperform Bitcoin over the next 12 months. Five tech giants race to build the best AI. All five pay the same chipmaker.
+> AI stocks will outperform Bitcoin over the next 12 months. Five tech giants race for the AI lead, and the same chipmaker gets paid by all five.
 
 ## How to run
 

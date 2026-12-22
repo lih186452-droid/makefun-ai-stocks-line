@@ -1,6 +1,6 @@
 from pathlib import Path
 
-LINE = "AI stocks will outperform Bitcoin over the next 12 months. Five tech giants race to build the best AI. All five pay the same chipmaker."
+LINE = "AI stocks will outperform Bitcoin over the next 12 months. Five tech giants race for the AI lead, and the same chipmaker gets paid by all five."
 
 
 def main():
